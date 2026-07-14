@@ -1,0 +1,2585 @@
+[
+  {
+    "timestamp": "2026-01-31 17:01:47.538",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.5,
+        "steer_rate": 0.0059605474487409845,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 0.5,
+        "steer_rate": 2.658970374789247,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.8,
+        "steer_rate": -0.9153494149055751,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 1
+  },
+  {
+    "timestamp": "2026-01-31 17:01:47.604",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.0,
+        "steer_rate": 0.02384218979496395,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.0,
+        "steer_rate": -1.2920469838922632,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -1.6,
+        "steer_rate": 0.5354673118789912,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 2
+  },
+  {
+    "timestamp": "2026-01-31 17:01:47.669",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.053287294191744425,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -0.7963649110829285,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -2.4000000000000004,
+        "steer_rate": 0.2612243743231887,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 3
+  },
+  {
+    "timestamp": "2026-01-31 17:01:47.734",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.08833531319034141,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -0.3497307685810802,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -3.2,
+        "steer_rate": 0.08478818482138283,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 4
+  },
+  {
+    "timestamp": "2026-01-31 17:01:47.798",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.12338333218893846,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -0.13885911141340546,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -4.0,
+        "steer_rate": 0.024244659663185064,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 5
+  },
+  {
+    "timestamp": "2026-01-31 17:01:47.863",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.10846239156184519,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -0.052481953516611946,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -4.8,
+        "steer_rate": 0.00674558153368097,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 6
+  },
+  {
+    "timestamp": "2026-01-31 17:01:47.927",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.09295113286007586,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -0.019180340169919985,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -5.6,
+        "steer_rate": 0.0019403212288127136,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 7
+  },
+  {
+    "timestamp": "2026-01-31 17:01:47.991",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.07907917748714255,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -0.006806824568477259,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -6.347244134197144,
+        "steer_rate": 0.0006000097746851054,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 8
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.056",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.06657961962974274,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -0.0023465914138385124,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -6.182686969429858,
+        "steer_rate": 0.0002033366317429541,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 9
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.120",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.05523659393166999,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -0.0007850392871848076,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -6.000647576098529,
+        "steer_rate": 7.603450428556903e-05,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 10
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.186",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.044876648803028024,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -0.0002544358714067843,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -5.87299432161511,
+        "steer_rate": 3.124024014852442e-05,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 11
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.250",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.03536160297765152,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -7.971943800359066e-05,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -5.640678156897005,
+        "steer_rate": 7.50302112240836e-06,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 12
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.315",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.026582605164986076,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -2.4082309921361067e-05,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -5.390409942139632,
+        "steer_rate": 7.799939960426508e-06,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 13
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.379",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.01845516835296525,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -6.99121408026266e-06,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -5.078350755431046,
+        "steer_rate": 6.001181341054422e-06,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 14
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.446",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.0109149932325273,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -1.942315084891774e-06,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -4.812341125993096,
+        "steer_rate": 3.897283315869998e-06,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 15
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.510",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.003914430495169152,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -5.136056481112525e-07,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -4.534704981864038,
+        "steer_rate": 2.2103322791233726e-06,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 16
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.574",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.002580539144255517,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": 1.4645598211207416,
+        "steer_rate": -1.2829687546980079e-07,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -4.248589376957796,
+        "steer_rate": 1.0847907352447977e-06,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 17
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.641",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.008592904429229761,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -3.957663882650508,
+        "steer_rate": 4.2734769902744857e-07,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 18
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.705",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.014136880062991367,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -3.664454747874911,
+        "steer_rate": 8.883254489812364e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 19
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.769",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.019219881392635335,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -3.164454747874911,
+        "steer_rate": -5.970900327119388e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 20
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.835",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.023844264930323697,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -2.664454747874911,
+        "steer_rate": -1.0774098804094967e-07,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 21
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.899",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.028008871122021495,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -2.164454747874911,
+        "steer_rate": -1.0926805244729915e-07,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 22
+  },
+  {
+    "timestamp": "2026-01-31 17:01:48.983",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.03171039647537224,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -1.7936479597772594,
+        "steer_rate": -9.322975128792793e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 23
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.049",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.03494461447016074,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -1.5371277253935938,
+        "steer_rate": -7.336796852604882e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 24
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.116",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.03770745845555974,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -1.2937149683815625,
+        "steer_rate": -1.6019282795230738e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 25
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.183",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.03999597476653868,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -1.0697775324354912,
+        "steer_rate": -1.9382112807948826e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 26
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.249",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.0418091504981918,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.6728836664984434,
+        "steer_rate": -2.1304429040358563e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 27
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.313",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.04314861764927341,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.5341816170916631,
+        "steer_rate": -2.2071281366789486e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 28
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.377",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.044019233585633824,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.3305947609336014,
+        "steer_rate": -2.192447267224812e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 29
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.441",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.04442953691219627,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.19994152313631838,
+        "steer_rate": -2.1079754991895627e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 30
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.505",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.0443920777613491,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.08821282103592379,
+        "steer_rate": -1.9723622102750527e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 31
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.569",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.043923622113066225,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.3551295884385681,
+        "steer_rate": -1.8006594463756964e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 32
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.633",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.04304523091335176,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.14487041156143188,
+        "steer_rate": -1.605561039327852e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 33
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.698",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.041782216319048514,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.6448704115614319,
+        "steer_rate": -1.3982680479619758e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 34
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.762",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.04016397927701987,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.1448704115614319,
+        "steer_rate": -1.1882711610684826e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 35
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.827",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.12448361046644693,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": -9.827954824959129e-09,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 36
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.891",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.07937859357537097,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": -7.855887954044682e-09,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 37
+  },
+  {
+    "timestamp": "2026-01-31 17:01:49.955",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.04794405899881513,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": -2.0701731618007202e-08,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 38
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.019",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.026293488873617828,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.669521122852526,
+        "steer_rate": -4.912171271305443e-09,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 39
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.084",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.6699999999999999,
+        "steer_rate": -0.01165934265482407,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176952,
+        "steer_rate": 2.3122580542975224e-09,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 40
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.151",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.13000000000000012,
+        "steer_rate": -0.0020876380974365893,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176938,
+        "steer_rate": 5.0472045085014905e-09,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 41
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.215",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.2570622189096352,
+        "steer_rate": 0.003805328884739811,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176914,
+        "steer_rate": 5.562940802450456e-09,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 42
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.279",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.257060577198593,
+        "steer_rate": 0.007088762796047905,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176902,
+        "steer_rate": 5.086659364550439e-09,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 43
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.344",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.2570582476366827,
+        "steer_rate": 0.0086028375047547,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176877,
+        "steer_rate": 4.259101358053408e-09,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 44
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.408",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.25705332886124754,
+        "steer_rate": 0.008967553988426476,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176857,
+        "steer_rate": 3.3985048967719034e-09,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 45
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.472",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.24294667113875246,
+        "steer_rate": 0.008625648707910622,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176834,
+        "steer_rate": 2.6256776180372254e-09,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 46
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.537",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.5570533288612476,
+        "steer_rate": 0.007897833492657554,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176859,
+        "steer_rate": 1.984544956319667e-09,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 47
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.601",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.05705332886124759,
+        "steer_rate": 0.006976689451685164,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176835,
+        "steer_rate": 1.4674161261107876e-09,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 48
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.665",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.4429466711387524,
+        "steer_rate": 0.005992834764466158,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176866,
+        "steer_rate": 1.0889451892287516e-09,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 49
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.730",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.9429466711387524,
+        "steer_rate": 0.0050479461252842615,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176841,
+        "steer_rate": 7.906893317172203e-10,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 50
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.796",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.14294667113875237,
+        "steer_rate": 0.004191446256620717,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.0755627343017688,
+        "steer_rate": 5.670535516838493e-10,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 51
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.860",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.6570533288612477,
+        "steer_rate": 0.037280695029895894,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176826,
+        "steer_rate": 4.0639925018987055e-10,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 52
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.925",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -1.4570533288612477,
+        "steer_rate": 0.1262150351282175,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.0755627343017687,
+        "steer_rate": 2.914102049944578e-10,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 53
+  },
+  {
+    "timestamp": "2026-01-31 17:01:50.988",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.9570533288612477,
+        "steer_rate": 0.2514059865894098,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176853,
+        "steer_rate": 2.0491565562441583e-10,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 54
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.052",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.4570533288612477,
+        "steer_rate": 0.39557223225395977,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176805,
+        "steer_rate": 1.539212333978579e-10,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 55
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.114",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.04294667113875228,
+        "steer_rate": 0.5444073159547471,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176821,
+        "steer_rate": 1.1061179229499007e-10,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 56
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.178",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.5429466711387523,
+        "steer_rate": 0.6929377481000085,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176905,
+        "steer_rate": 7.595653706699013e-11,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 57
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.242",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.0429466711387523,
+        "steer_rate": 0.8389092079109335,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176837,
+        "steer_rate": 5.331328000596214e-11,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 58
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.306",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 0.7362496687128041,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176914,
+        "steer_rate": 3.8366752483365296e-11,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 59
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.370",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.6699999999999999,
+        "steer_rate": 1.2677853339346583,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.075562734301768,
+        "steer_rate": 2.8325962235509206e-11,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 60
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.435",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.13000000000000012,
+        "steer_rate": 1.3526883630521067,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176925,
+        "steer_rate": 1.7837360061223606e-11,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 61
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.499",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.9300000000000002,
+        "steer_rate": 1.3400520024607758,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430176777,
+        "steer_rate": 1.2260505978523017e-11,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 62
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.563",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -1.7300000000000002,
+        "steer_rate": 1.3083418900334742,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.07556273430177111,
+        "steer_rate": 1.252163650544702e-11,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 63
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.628",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -1.2300000000000002,
+        "steer_rate": 1.2730554491369275,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.8755627343017711,
+        "steer_rate": 8.418276492561105e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 64
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.695",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.7300000000000002,
+        "steer_rate": 1.249690103137862,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.3755627343017711,
+        "steer_rate": 1.9397695255607417e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 65
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.759",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.2300000000000002,
+        "steer_rate": 1.2382458520362793,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.12443726569822888,
+        "steer_rate": 2.064284507219405e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 66
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.823",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.2699999999999998,
+        "steer_rate": 1.2387226958321795,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.6244372656982289,
+        "steer_rate": 1.877603107713899e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 67
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.888",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.7699999999999998,
+        "steer_rate": 1.2511206345255594,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.1244372656982289,
+        "steer_rate": 7.024938790400892e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 68
+  },
+  {
+    "timestamp": "2026-01-31 17:01:51.952",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.2699999999999998,
+        "steer_rate": 1.2754396681164253,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.32443726569822884,
+        "steer_rate": 2.8481618105646866e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 69
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.017",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": 1.3081034681355241,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.4755627343017712,
+        "steer_rate": 2.0762089963932695e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 70
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.082",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.6699999999999999,
+        "steer_rate": 1.3336146112161358,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -1.2755627343017713,
+        "steer_rate": 7.961417983204377e-13,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 71
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.157",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.13000000000000012,
+        "steer_rate": 1.3400520024607774,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.7755627343017713,
+        "steer_rate": 5.595524044110789e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 72
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.223",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.9300000000000002,
+        "steer_rate": 1.3274156418694458,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.27556273430177125,
+        "steer_rate": -1.865174681370263e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 73
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.288",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.43000000000000016,
+        "steer_rate": 1.3112029528088707,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.22443726569822875,
+        "steer_rate": -5.595524044110789e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 74
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.352",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.06999999999999984,
+        "steer_rate": 1.3069113586457752,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.7244372656982287,
+        "steer_rate": -9.325266253634723e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 75
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.420",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.5699999999999998,
+        "steer_rate": 1.3145408593801657,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.2244372656982287,
+        "steer_rate": -3.1086244689504383e-13,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 76
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.485",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.0699999999999998,
+        "steer_rate": 1.334091455012036,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.4244372656982287,
+        "steer_rate": -2.9255070588263266e-13,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 77
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.551",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.2699999999999998,
+        "steer_rate": 1.3500657221746626,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.37556273430177134,
+        "steer_rate": -1.9273471707492718e-13,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 78
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.615",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.5300000000000002,
+        "steer_rate": 1.346966237501313,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -1.1755627343017714,
+        "steer_rate": -1.4299672557172016e-13,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 79
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.679",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -1.3300000000000003,
+        "steer_rate": 0.9562202627032379,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.6755627343017714,
+        "steer_rate": -2.4528989950312052e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 80
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.745",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.8300000000000003,
+        "steer_rate": 0.6163809616713136,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.17556273430177138,
+        "steer_rate": -4.385467683443167e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 81
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.809",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.3300000000000003,
+        "steer_rate": 0.3775764961900716,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.3244372656982286,
+        "steer_rate": -3.730349362740526e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 82
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.875",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.1699999999999997,
+        "steer_rate": 0.2161159661343497,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.8244372656982286,
+        "steer_rate": -3.074623888821293e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 83
+  },
+  {
+    "timestamp": "2026-01-31 17:01:52.940",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.6699999999999997,
+        "steer_rate": 0.09989922358228309,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.3244372656982286,
+        "steer_rate": -8.738149093190373e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 84
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.005",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.1699999999999997,
+        "steer_rate": 0.02725492826423359,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.5244372656982286,
+        "steer_rate": -4.318073676401468e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 85
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.073",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.018491485423680842,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.2755627343017715,
+        "steer_rate": -1.8311741012411176e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 86
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.138",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.0456268382178191,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -1.0755627343017715,
+        "steer_rate": -1.9331758416285538e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 87
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.203",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.059928663408280514,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -1.8755627343017716,
+        "steer_rate": -1.2094492074510299e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 88
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.268",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.06546149029847648,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -1.3755627343017716,
+        "steer_rate": -6.217248937900877e-15,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 89
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.334",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.06517330889537565,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.8755627343017716,
+        "steer_rate": 0.0,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 90
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.401",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.061200606891506304,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.37556273430177156,
+        "steer_rate": 6.217248937900877e-15,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 91
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.467",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 1.47,
+        "steer_rate": -0.055082978905312,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.12443726569822844,
+        "steer_rate": -3.400058012914542e-16,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 92
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.532",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": 0.6699999999999999,
+        "steer_rate": -0.04791641578648953,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.6244372656982284,
+        "steer_rate": 6.217248937900877e-15,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 93
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.601",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.08973254021707988,
+        "steer_rate": -0.040394533256001175,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.1244372656982284,
+        "steer_rate": 3.400058012914542e-16,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 94
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.667",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.13196006234555963,
+        "steer_rate": -0.03299767931952147,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": 0.0,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 95
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.732",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.17413306970939407,
+        "steer_rate": -0.02615170619119933,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": 2.4528989950312052e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 96
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.801",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.2162247855948255,
+        "steer_rate": -0.020137219560240283,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.669521122852526,
+        "steer_rate": 1.2434497875801753e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 97
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.869",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.2582086017404891,
+        "steer_rate": -0.015062767712920255,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.13047887714747408,
+        "steer_rate": 3.400058012914542e-16,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 98
+  },
+  {
+    "timestamp": "2026-01-31 17:01:53.942",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.3000580621469034,
+        "steer_rate": -0.010924803788754822,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.9304788771474741,
+        "steer_rate": 0.0,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 99
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.007",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.34174684825942975,
+        "steer_rate": -0.007652259251827331,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.4304788771474741,
+        "steer_rate": -6.800116025829084e-16,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 100
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.071",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.3832487703526801,
+        "steer_rate": -0.0051385354663437965,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.06952112285252587,
+        "steer_rate": -1.1754486273218845e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 101
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.135",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.42453776601686033,
+        "steer_rate": -0.003263509047891411,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.5695211228525259,
+        "steer_rate": -1.2434497875801753e-14,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 102
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.198",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.4655879047876123,
+        "steer_rate": -0.0019078489612534,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": -0.23047887714747417,
+        "steer_rate": -6.800116025829084e-16,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 103
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.262",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.5063733973606386,
+        "steer_rate": -0.0009616049407643601,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.26952112285252583,
+        "steer_rate": 6.800116025829084e-16,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 104
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.327",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.5468686078817946,
+        "steer_rate": -0.00032868209981629093,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 0.7695211228525258,
+        "steer_rate": -6.800116025829084e-16,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 105
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.392",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.5870480681125336,
+        "steer_rate": 7.151006589278808e-05,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.2695211228525258,
+        "steer_rate": -1.1191048088221578e-13,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 106
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.456",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.626886492624995,
+        "steer_rate": 0.0003042398284955894,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": 7.03223070053216e-13,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 107
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.522",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.6663587944835345,
+        "steer_rate": 0.00042072499716283573,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": 9.325812691529656e-13,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 108
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.588",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.7054401010914987,
+        "steer_rate": 0.0004599626720356298,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": 2.026811010691354e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 109
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.674",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.7441057700283056,
+        "steer_rate": 0.00045075315386444714,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": 3.3199927182425704e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 110
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.740",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.7823314047898385,
+        "steer_rate": 0.000413683943510712,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": -6.559161200292429e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 111
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.806",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.8200928703933421,
+        "steer_rate": 0.00036293644057927565,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": -3.1017089938134568e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 112
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.872",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.8573663088316961,
+        "steer_rate": 0.0003078468561890091,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": -1.312361677663354e-13,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 113
+  },
+  {
+    "timestamp": "2026-01-31 17:01:54.937",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.8941281543720375,
+        "steer_rate": 0.0002541997670535423,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": 2.2568431498615205e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 114
+  },
+  {
+    "timestamp": "2026-01-31 17:01:55.001",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.9303551486969645,
+        "steer_rate": 0.0002052625485715609,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": 4.003890101411667e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 115
+  },
+  {
+    "timestamp": "2026-01-31 17:01:55.065",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -0.966024355887027,
+        "steer_rate": 0.0001625860618261754,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": -5.732947103154196e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 116
+  },
+  {
+    "timestamp": "2026-01-31 17:01:55.131",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -1.0011131772429094,
+        "steer_rate": 0.00012660516433005142,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": 3.183881110147002e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 117
+  },
+  {
+    "timestamp": "2026-01-31 17:01:55.195",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -1.0355993659455558,
+        "steer_rate": 9.707479684983866e-05,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": 2.0019480864719164e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 118
+  },
+  {
+    "timestamp": "2026-01-31 17:01:55.260",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -1.0694610415528505,
+        "steer_rate": 7.337573501331462e-05,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": -3.1714526838033663e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 119
+  },
+  {
+    "timestamp": "2026-01-31 17:01:55.324",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -1.1026767043324264,
+        "steer_rate": 5.472042242082864e-05,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": 1.7477087485562315e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 120
+  },
+  {
+    "timestamp": "2026-01-31 17:01:55.393",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -1.1352252494317445,
+        "steer_rate": 1.2370216246893051e-05,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": -6.26141326287577e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 121
+  },
+  {
+    "timestamp": "2026-01-31 17:01:55.460",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -1.1670859808887415,
+        "steer_rate": 1.27428885621228e-05,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": 3.4139314639136664e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 122
+  },
+  {
+    "timestamp": "2026-01-31 17:01:55.529",
+    "vehicles": {
+      "测试车辆1": {
+        "acc": -1.1982386254878967,
+        "steer_rate": 1.2811682191582463e-05,
+        "vehicle_type": "自车"
+      },
+      "npc1": {
+        "acc": null,
+        "steer_rate": null,
+        "vehicle_type": "周车"
+      },
+      "npc2": {
+        "acc": 1.469521122852526,
+        "steer_rate": -2.8481618105646866e-12,
+        "vehicle_type": "周车"
+      }
+    },
+    "step": 123
+  }
+]

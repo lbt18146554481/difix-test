@@ -1,0 +1,18 @@
+realcar_path: /root/autodl-tmp/HUGSIM/3DRealCar
+model_base: /root/autodl-tmp/HUGSIM/scene_reconstruction_abbreviation
+uniad_path:  /root/autodl-tmp/HUGSIM/UniAD_Sim/tools/e2e.sh
+vad_path:  /root/autodl-tmp/HUGSIM/VAD_Sim/tools/e2e.sh
+ltf_path: /root/autodl-tmp/NAVSIM/ltf_e2e.sh
+output_dir: /root/autodl-tmp/HUGSIM/output/benckmark/out/nuscenes
+HD_map:
+  path: /nas/datasets/nuScenes/raw/Trainval
+  version: nusc_trainval
+# realcar_path: /root/autodl-tmp/HUGSIM/3DRealCar
+# model_base: /root/autodl-tmp/HUGSIM/output
+# uniad_path:  /root/autodl-tmp/HUGSIM/UniAD_Sim/tools/e2e.sh
+# vad_path:  /root/autodl-tmp/HUGSIM/VAD_Sim/tools/e2e.sh
+# ltf_path: /root/autodl-tmp/NAVSIM/ltf_e2e.sh
+# output_dir: /root/autodl-tmp/HUGSIM/output/benckmark/out/nuscenes
+# HD_map:
+#   path: /nas/datasets/nuScenes/raw/Trainval
+#   version: nusc_trainval

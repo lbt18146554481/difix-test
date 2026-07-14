@@ -1,0 +1,11 @@
+cd /root/autodl-tmp/HUGSIM
+pixi shell
+
+python eval_render/export_scene.py --model_path /root/autodl-tmp/HUGSIM/output/scene-0383/ --output_path /root/autodl-tmp/HUGSIM/output/scene-0383/ckpts/ --iteration 30000
+
+python eval_render/convert_vehicles.py --vehicle_path /root/autodl-tmp/HUGSIM/3DRealCar/car1/
+python eval_render/convert_scene.py --model_path /root/autodl-tmp/HUGSIM/output/scene-0383/ckpts/
+
+
+cd gui
+python app.py --scene /root/autodl-tmp/HUGSIM/output/scene-0383/ckpts/ --car_folder /root/autodl-tmp/HUGSIM/3DRealCar/car1/converted

@@ -1,0 +1,10 @@
+# Paths are rewritten by run_difix_sim_demo.sh via absolute paths.
+realcar_path: PLACEHOLDER_REALCAR
+model_base: PLACEHOLDER_MODEL_BASE
+uniad_path: /dev/null
+vad_path: /dev/null
+ltf_path: /dev/null
+output_dir: PLACEHOLDER_OUTPUT
+HD_map:
+  path: /tmp
+  version: unused

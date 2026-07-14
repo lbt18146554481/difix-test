@@ -1,0 +1,27 @@
+cd /root/autodl-tmp/HUGSIM
+pixi shell
+
+python eval_render/export_scene.py --model_path /root/autodl-tmp/HUGSIM/output/scene-0383/ --output_path /root/autodl-tmp/HUGSIM/output/scene-0383/ckpts/ --iteration 30000
+
+python eval_render/convert_vehicles.py --vehicle_path /root/autodl-tmp/HUGSIM/3DRealCar
+python eval_render/convert_scene.py --model_path /root/autodl-tmp/HUGSIM/output/scene-0383/ckpts/
+
+
+cd gui
+python app.py --scene /root/autodl-tmp/HUGSIM/output/scene-0062 --car_folder /root/autodl-tmp/HUGSIM/3DRealCar/converted
+
+python app.py --scene /root/autodl-tmp/HUGSIM/output/nusc_scene/scene-0062 --car_folder /root/autodl-tmp/HUGSIM/3DRealCar/converted
+
+python app.py --scene /root/autodl-tmp/HUGSIM/scene_reconstruction_abbreviation/scene-0107 --car_folder /root/autodl-tmp/HUGSIM/3DRealCar/converted
+
+
+dataset_name = nuscenes
+ad_cuda=true
+scenario_name = scene-0383-easy-00
+CUDA_VISIBLE_DEVICES=0 \
+python closed_loop.py --scenario_path ./configs/benchmark/${dataset_name}/${scenario_name}.yaml \
+            --base_path ./configs/sim/${dataset_name}_base.yaml \
+            --camera_path ./configs/sim/${dataset_name}_camera.yaml \
+            --kinematic_path ./configs/sim/kinematic.yaml \
+            --ad ${method_name: ltf] \
+            --ad_cuda ${ad_cuda}

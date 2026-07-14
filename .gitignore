@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.pth
+*.pt
+*.pkl
+*.ply
+*.splat
+.DS_Store
+.ipynb_checkpoints/
+phd-gen-main/data_difix_demo/
+phd-gen-main/outputs/
+phd-gen-main/configs/sim/difix_demo_base.local.yaml
+*.bak

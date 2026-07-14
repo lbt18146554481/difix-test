@@ -1,0 +1,1 @@
+❌ 场景 scene-0253 处理失败 (步骤: python "${BASE_DIR}/data/colmap/update_campose.py" --datapath "${out}")

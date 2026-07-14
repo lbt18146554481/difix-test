@@ -1,0 +1,14 @@
+mode: difix_demo
+plan_list: []
+load_HD_map: false
+start_euler:
+- 0.0
+- 0.0
+- 0.0
+start_ab:
+- 3.5
+- 0
+start_velo: 3
+start_steer: 0
+scene_name: scene-0383
+iteration: 30000
